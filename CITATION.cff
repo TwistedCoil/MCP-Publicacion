@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Si utiliza este reporte, por favor cítelo mediante los siguientes metadatos."
+title: "Superficie de Ataque y Modelo de Confianza del Model Context Protocol (MCP): un análisis de riesgo multidimensional con escenarios ilustrativos y un marco de mitigación"
+abstract: >-
+  Reporte técnico que analiza el modelo de confianza y la superficie de ataque del
+  Model Context Protocol (MCP) de Anthropic. Formaliza la confianza implícita por
+  diseño, aplica STRIDE a la topología Cliente-Servidor-Recurso, evalúa el impacto
+  estratégico, táctico y operativo a partir de tres escenarios ilustrativos y
+  propone un marco de mitigación de diez controles priorizados.
+type: report
+authors:
+  - family-names: "Valdés"
+    given-names: "René"
+    orcid: "https://orcid.org/0009-0004-2431-8045"
+    affiliation: "Ciberlabs; DUOC UC"
+    email: "rene@ciberlabs.cl"
+date-released: "2026-07-16"
+version: "1.0.0"
+doi: "10.5281/zenodo.21401863"
+url: "https://doi.org/10.5281/zenodo.21401863"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.21401863"
+    description: "Versión publicada en Zenodo"
+license: CC-BY-4.0
+keywords:
+  - Model Context Protocol
+  - MCP
+  - LLM security
+  - prompt injection
+  - threat modeling
+  - STRIDE
+  - autonomous agents
+  - machine identity
+  - Zero Trust
+  - cybersecurity

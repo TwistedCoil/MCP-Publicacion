@@ -1,0 +1,31 @@
+{
+  "upload_type": "publication",
+  "publication_type": "report",
+  "title": "Superficie de Ataque y Modelo de Confianza del Model Context Protocol (MCP): un análisis de riesgo multidimensional con escenarios ilustrativos y un marco de mitigación",
+  "language": "spa",
+  "creators": [
+    {
+      "name": "Valdés, René",
+      "orcid": "0009-0004-2431-8045",
+      "affiliation": "Ciberlabs; DUOC UC"
+    }
+  ],
+  "description": "Reporte técnico que analiza el modelo de confianza y la superficie de ataque del Model Context Protocol (MCP) de Anthropic. Formaliza el problema de la confianza implícita por diseño, aplica el marco STRIDE a la topología Cliente-Servidor-Recurso, evalúa el impacto en los planos estratégico, táctico y operativo a partir de tres escenarios ilustrativos (agotamiento de cuota, ejecución remota de comandos vía prompt injection indirecto y exfiltración de credenciales), y propone un marco de mitigación de diez controles priorizados alineado con OWASP Top 10 for LLM Applications, NIST AI RMF, CIS Controls e ISO/IEC 27001:2022.",
+  "keywords": [
+    "Model Context Protocol",
+    "MCP",
+    "LLM security",
+    "prompt injection",
+    "threat modeling",
+    "STRIDE",
+    "autonomous agents",
+    "machine identity",
+    "Zero Trust",
+    "cybersecurity"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "doi": "10.5281/zenodo.21401863",
+  "notes": "Reporte derivado y formalizado a partir de la presentación técnica homónima impartida en ISACA CyberSecurity Day (diciembre de 2025). Los casos de estudio son escenarios ilustrativos/sintéticos; las cifras de impacto son estimaciones para fines de análisis, no incidentes auditados individuales.",
+  "version": "1.0.0"
+}
